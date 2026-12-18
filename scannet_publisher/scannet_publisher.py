@@ -212,7 +212,7 @@ class ScanNetPublisher(Node):
 
     def publish_extrinsics_tf(self, T, parent_frame, child_frame, stamp):
         if not np.isfinite(T).all():
-            self.get_logger().warn('Invalid transform — skipping TF publish')
+            self.get_logger().warning('Invalid transform — skipping TF publish')
             return
 
         U, _, Vt = np.linalg.svd(T[:3, :3])
