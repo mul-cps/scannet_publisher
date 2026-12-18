@@ -33,6 +33,8 @@ Parameters:
 - `ground_truth` (type: `bool`): publish the ground truth camera poses (default: `True`)
 - `seq_start` (type: `int`): image index where to start sequence
 - `seq_duration` (type: `int`): number of images to publish
+- `jpeg_quality` (type: `int`): JPEG quality (0-100) of the compressed colour images (default: `90`)
+- `png_compression` (type: `int`): PNG compression level (0-9) of the compressed depth images, 0 is the fastest to encode and decode (default: `0`)
 
 
 Topics:
