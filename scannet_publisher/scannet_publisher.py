@@ -57,6 +57,26 @@ class ScanNetPublisher(Node):
             ),
         ).value
 
+        self.jpeg_quality = self.declare_parameter(
+            name='jpeg_quality',
+            value=90,
+            descriptor=ParameterDescriptor(
+                read_only=True,
+                integer_range=[IntegerRange(from_value=0, to_value=100)],
+                description='JPEG quality of the compressed colour images',
+            ),
+        ).value
+
+        self.png_compression = self.declare_parameter(
+            name='png_compression',
+            value=0,
+            descriptor=ParameterDescriptor(
+                read_only=True,
+                integer_range=[IntegerRange(from_value=0, to_value=9)],
+                description='PNG compression level of the depth images (0: fastest)',
+            ),
+        ).value
+
         if not file_path:
             raise RuntimeError('File path not provided!')
         if not os.path.exists(file_path):
@@ -149,7 +169,9 @@ class ScanNetPublisher(Node):
                 self.pub_color_info,
             )
 
-            success, color_encoded = cv2.imencode('.jpg', color_resized)
+            success, color_encoded = cv2.imencode(
+                '.jpg', color_resized, [cv2.IMWRITE_JPEG_QUALITY, self.jpeg_quality]
+            )
             if success:
                 color_comp_msg = CompressedImage()
                 color_comp_msg.header.stamp = tnow
@@ -176,7 +198,9 @@ class ScanNetPublisher(Node):
                 self.pub_depth_info,
             )
 
-            success, depth_png = cv2.imencode('.png', depth)
+            success, depth_png = cv2.imencode(
+                '.png', depth, [cv2.IMWRITE_PNG_COMPRESSION, self.png_compression]
+            )
             if success:
                 depth_comp_msg = CompressedImage()
                 depth_comp_msg.header.stamp = tnow
