@@ -1,0 +1,17 @@
+Package: ros-jazzy-scannet-publisher
+Architecture: amd64
+Version: 0-2026.12.18.16.39
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 72
+Depends: python3-numpy, python3-opencv, python3-scipy, ros-jazzy-geometry-msgs, ros-jazzy-rcl-interfaces, ros-jazzy-rclpy, ros-jazzy-rosgraph-msgs, ros-jazzy-sensor-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-scannet-publisher_0-2026.12.18.16.39_amd64.deb
+Size: 15522
+MD5sum: f86a30a749be9eb64a9f465e915ce72a
+SHA1: 5ca863442572f835a922f481432558861c79b26d
+SHA256: 6f8a65768800dd878bf3d994d172b2ff459681419e225ef32655c695d1f9c9a2
+SHA512: 602c1231accf1d2959b5e9abd66017dda1ba3ad26f30f45bc111b47a6f0bdae7f23e2991a6c24bc9c9c10f58a6886fc659fa2dac693e9ac7446dfb7e5179137e
+Homepage: https://index.ros.org/p/scannet_publisher/#jazzy
+Description: publisher for ScanNet RGB-D sequences
+
