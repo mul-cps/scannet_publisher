@@ -1,0 +1,17 @@
+Package: ros-lyrical-scannet-publisher
+Architecture: amd64
+Version: 0-2026.12.18.16.39
+Priority: optional
+Section: misc
+Maintainer: "Christian Rauch" <Christian.Rauch@unileoben.ac.at>
+Installed-Size: 73
+Depends: python3-numpy, python3-opencv, python3-scipy, ros-lyrical-geometry-msgs, ros-lyrical-rcl-interfaces, ros-lyrical-rclpy, ros-lyrical-rosgraph-msgs, ros-lyrical-sensor-msgs, ros-lyrical-tf2-ros
+Filename: ./ros-lyrical-scannet-publisher_0-2026.12.18.16.39_amd64.deb
+Size: 16048
+MD5sum: afe2097720687f3c4fcef00120021ef4
+SHA1: bdffa4652bea9a2e43a57fa8c9c4a4006f9f4931
+SHA256: dd99aa2ee775e4c9ddb7e10e4154d430b72caa15c5e8414ab1efc8a16722f36d
+SHA512: 424b808f4718899125b7bd92d3114d3f99639fbe23df9f7997a224ac2c093c31eeea51442679a1f41fd4212a9ed5c019d07e99cb1748a5cf6eb41be95ebaea1a
+Homepage: https://index.ros.org/p/scannet_publisher/#lyrical
+Description: publisher for ScanNet RGB-D sequences
+
